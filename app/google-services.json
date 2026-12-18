@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "509059551994",
+    "project_id": "pert14pam",
+    "storage_bucket": "pert14pam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509059551994:android:48018e8d2c114d5e152f43",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGrCsjEEnvQCIGpvOjHIGFGUAQjb-pHdA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
